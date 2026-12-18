@@ -1,13 +1,28 @@
 {
  "channel": "retrosaieno",
- "count": 0,
- "generated_at": "Dec 18, 2026 09:25 AM",
- "generated_ts": 1797607500,
- "items": [],
- "locked": true,
- "now_playing": "Angelique Special 2",
- "platform": "NEC PC-FX",
+ "count": 2,
+ "generated_at": "Dec 18, 2026 09:35 AM",
+ "generated_ts": 1797608100,
+ "items": [
+  {
+   "login": "fruhara",
+   "pos": 1,
+   "requested_at": "2026-12-18T15:32:53.368208+00:00",
+   "title": "Ratchet: Deadlocked",
+   "username": "fruhara"
+  },
+  {
+   "login": "ftakano",
+   "pos": 2,
+   "requested_at": "2026-12-18T15:32:29.200217+00:00",
+   "title": "Snake Rattle 'n' Roll",
+   "username": "fTakano"
+  }
+ ],
+ "locked": false,
+ "now_playing": "Luigi's Mansion",
+ "platform": "Nintendo GameCube",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "NEC_PC-FX"
+ "theme": "Nintendo_GameCube"
 }
