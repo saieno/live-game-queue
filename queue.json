@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
  "count": 2,
- "generated_at": "Dec 18, 2026 09:35 AM",
- "generated_ts": 1797608100,
+ "generated_at": "Dec 18, 2026 09:45 AM",
+ "generated_ts": 1797608700,
  "items": [
   {
    "login": "fruhara",
@@ -20,9 +20,9 @@
   }
  ],
  "locked": false,
- "now_playing": "Luigi's Mansion",
- "platform": "Nintendo GameCube",
+ "now_playing": "The Legend of Zelda: Ocarina of Time",
+ "platform": "Nintendo Switch",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Nintendo_GameCube"
+ "theme": "Nintendo_Switch"
 }
