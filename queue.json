@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
  "count": 2,
- "generated_at": "Dec 19, 2026 12:00 PM",
- "generated_ts": 1797703200,
+ "generated_at": "Dec 19, 2026 12:05 PM",
+ "generated_ts": 1797703500,
  "items": [
   {
    "login": "fruhara",
@@ -20,9 +20,9 @@
   }
  ],
  "locked": true,
- "now_playing": "Grand Theft Auto: Vice City",
- "platform": "Starting Soon",
+ "now_playing": "Grand Theft Auto",
+ "platform": "Sony PlayStation 1",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Default"
+ "theme": "Sony_PlayStation_1"
 }
