@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
  "count": 2,
- "generated_at": "Dec 19, 2026 12:25 PM",
- "generated_ts": 1797704700,
+ "generated_at": "Dec 19, 2026 12:30 PM",
+ "generated_ts": 1797705000,
  "items": [
   {
    "login": "fruhara",
@@ -21,8 +21,8 @@
  ],
  "locked": true,
  "now_playing": "Grand Theft Auto V",
- "platform": "Sony PlayStation 4",
+ "platform": "JustChatting",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Sony_PlayStation_4"
+ "theme": "Default"
 }
