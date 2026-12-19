@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
  "count": 2,
- "generated_at": "Dec 19, 2026 12:05 PM",
- "generated_ts": 1797703500,
+ "generated_at": "Dec 19, 2026 12:10 PM",
+ "generated_ts": 1797703800,
  "items": [
   {
    "login": "fruhara",
@@ -20,9 +20,9 @@
   }
  ],
  "locked": true,
- "now_playing": "Grand Theft Auto",
- "platform": "Sony PlayStation 1",
+ "now_playing": "Saints Row",
+ "platform": "Microsoft Xbox 360",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Sony_PlayStation_1"
+ "theme": "Microsoft_Xbox_360"
 }
