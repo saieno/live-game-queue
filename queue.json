@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
  "count": 2,
- "generated_at": "Dec 19, 2026 09:50 AM",
- "generated_ts": 1797695400,
+ "generated_at": "Dec 19, 2026 09:55 AM",
+ "generated_ts": 1797695700,
  "items": [
   {
    "login": "fruhara",
@@ -19,9 +19,9 @@
    "username": "fTakano"
   }
  ],
- "locked": false,
+ "locked": true,
  "now_playing": "The Legend of Zelda: Ocarina of Time",
- "platform": "JustChatting",
+ "platform": "Scene",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
  "theme": "Default"
