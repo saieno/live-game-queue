@@ -1,21 +1,21 @@
 {
  "channel": "retrosaieno",
  "count": 1,
- "generated_at": "Dec 21, 2026 11:45 AM",
- "generated_ts": 1797875100,
+ "generated_at": "Dec 21, 2026 12:05 PM",
+ "generated_ts": 1797876300,
  "items": [
   {
-   "login": "shadikennn",
+   "login": "guiniguy",
    "pos": 1,
-   "requested_at": "2026-12-21T17:42:15.266998+00:00",
-   "title": "Pokémon Pokopia",
-   "username": "Shadikennn"
+   "requested_at": "2026-12-21T18:00:53.591498+00:00",
+   "title": "Ghostrunner",
+   "username": "guiniguy"
   }
  ],
  "locked": false,
- "now_playing": "Drakengard 3",
- "platform": "Sony PlayStation 3",
+ "now_playing": "Pokémon Pokopia",
+ "platform": "Nintendo Switch",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Sony_PlayStation_3"
+ "theme": "Nintendo_Switch"
 }
