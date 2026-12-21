@@ -1,21 +1,21 @@
 {
  "channel": "retrosaieno",
  "count": 1,
- "generated_at": "Dec 21, 2026 11:25 AM",
- "generated_ts": 1797873900,
+ "generated_at": "Dec 21, 2026 11:30 AM",
+ "generated_ts": 1797874200,
  "items": [
   {
-   "login": "shadikennn",
+   "login": "guiniguy",
    "pos": 1,
-   "requested_at": "2026-12-21T17:24:37.031497+00:00",
-   "title": "Aggressive Inline",
-   "username": "Shadikennn"
+   "requested_at": "2026-12-21T17:25:46.275504+00:00",
+   "title": "Drakengard 3",
+   "username": "guiniguy"
   }
  ],
  "locked": false,
- "now_playing": "The Legend of Zelda: Breath of the Wild",
- "platform": "Nintendo Wii U",
+ "now_playing": "Aggressive Inline",
+ "platform": "Nintendo GameCube",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Nintendo_Wii_U"
+ "theme": "Nintendo_GameCube"
 }
