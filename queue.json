@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Dec 28, 2026 01:45 PM",
- "generated_ts": 1798487100,
+ "generated_at": "Dec 28, 2026 01:55 PM",
+ "generated_ts": 1798487700,
  "items": [],
  "locked": false,
- "now_playing": "Metal Slug: Super Vehicle-001",
- "platform": "SNK NeoGeo AES",
+ "now_playing": "The Legend of Zelda: Ocarina of Time",
+ "platform": "Nintendo Switch",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "SNK_NeoGeo_AES"
+ "theme": "Nintendo_Switch"
 }
