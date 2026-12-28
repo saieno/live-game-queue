@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
- "count": 1,
- "generated_at": "Dec 28, 2026 02:00 PM",
- "generated_ts": 1798488000,
+ "count": 2,
+ "generated_at": "Dec 28, 2026 02:10 PM",
+ "generated_ts": 1798488600,
  "items": [
   {
    "login": "blitzbrom",
@@ -10,6 +10,13 @@
    "requested_at": "2026-12-28T19:59:04.833796+00:00",
    "title": "Ratchet & Clank Future: Tools of Destruction",
    "username": "BlitzBrom"
+  },
+  {
+   "login": "cyona_vt",
+   "pos": 2,
+   "requested_at": "2026-12-28T20:08:56.935791+00:00",
+   "title": ".hack//Infection",
+   "username": "Cyona_VT"
   }
  ],
  "locked": false,
