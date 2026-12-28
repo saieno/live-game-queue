@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
- "count": 2,
- "generated_at": "Dec 28, 2026 02:25 PM",
- "generated_ts": 1798489500,
+ "count": 4,
+ "generated_at": "Dec 28, 2026 02:30 PM",
+ "generated_ts": 1798489800,
  "items": [
   {
    "login": "blitzbrom",
@@ -17,11 +17,25 @@
    "requested_at": "2026-12-28T20:08:56.935791+00:00",
    "title": ".hack//Infection",
    "username": "Cyona_VT"
+  },
+  {
+   "login": "derpytater143",
+   "pos": 3,
+   "requested_at": "2026-12-28T20:29:14.218794+00:00",
+   "title": "Spyro 2: Ripto's Rage!",
+   "username": "DerpyTater143"
+  },
+  {
+   "login": "big_tx",
+   "pos": 4,
+   "requested_at": "2026-12-28T20:29:56.839292+00:00",
+   "title": "Bloody Roar",
+   "username": "Big_Tx"
   }
  ],
  "locked": false,
  "now_playing": "The Legend of Zelda: Ocarina of Time",
- "platform": "Raided",
+ "platform": "JustChatting",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
  "theme": "Default"
