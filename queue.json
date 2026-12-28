@@ -1,13 +1,21 @@
 {
  "channel": "retrosaieno",
- "count": 0,
- "generated_at": "Dec 28, 2026 01:25 PM",
- "generated_ts": 1798485900,
- "items": [],
- "locked": true,
- "now_playing": "Batsugun",
- "platform": "Sega Saturn Japan",
+ "count": 1,
+ "generated_at": "Dec 28, 2026 01:30 PM",
+ "generated_ts": 1798486200,
+ "items": [
+  {
+   "login": "blitzbrom",
+   "pos": 1,
+   "requested_at": "2026-12-28T19:26:22.646289+00:00",
+   "title": "Metal Slug",
+   "username": "BlitzBrom"
+  }
+ ],
+ "locked": false,
+ "now_playing": "Shinobi",
+ "platform": "Sony PlayStation 2",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Sega_Saturn_Japan"
+ "theme": "Sony_PlayStation_2"
 }
