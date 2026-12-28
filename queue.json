@@ -1,9 +1,17 @@
 {
  "channel": "retrosaieno",
- "count": 0,
- "generated_at": "Dec 28, 2026 01:55 PM",
- "generated_ts": 1798487700,
- "items": [],
+ "count": 1,
+ "generated_at": "Dec 28, 2026 02:00 PM",
+ "generated_ts": 1798488000,
+ "items": [
+  {
+   "login": "blitzbrom",
+   "pos": 1,
+   "requested_at": "2026-12-28T19:59:04.833796+00:00",
+   "title": "Ratchet & Clank Future: Tools of Destruction",
+   "username": "BlitzBrom"
+  }
+ ],
  "locked": false,
  "now_playing": "The Legend of Zelda: Ocarina of Time",
  "platform": "Nintendo Switch",
