@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
- "count": 4,
- "generated_at": "Dec 29, 2026 10:20 AM",
- "generated_ts": 1798561200,
+ "count": 6,
+ "generated_at": "Dec 29, 2026 10:25 AM",
+ "generated_ts": 1798561500,
  "items": [
   {
    "login": "cyona_vt",
@@ -31,11 +31,25 @@
    "requested_at": "2026-12-28T20:30:20.373296+00:00",
    "title": "Jak and Daxter: The Precursor Legacy",
    "username": "ItsClairBear"
+  },
+  {
+   "login": "shadvi7z",
+   "pos": 5,
+   "requested_at": "2026-12-29T16:21:02.314585+00:00",
+   "title": "Astro Boy: The Video Game",
+   "username": "Shadvi7Z"
+  },
+  {
+   "login": "x33843",
+   "pos": 6,
+   "requested_at": "2026-12-29T16:22:35.464584+00:00",
+   "title": "Whirlo",
+   "username": "x33843"
   }
  ],
- "locked": true,
+ "locked": false,
  "now_playing": "Ratchet & Clank Future: Tools of Destruction",
- "platform": "Starting Soon",
+ "platform": "JustChatting",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
  "theme": "Default"
