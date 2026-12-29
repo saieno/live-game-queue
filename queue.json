@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Dec 29, 2026 05:20 PM",
- "generated_ts": 1798586400,
+ "generated_at": "Dec 29, 2026 05:30 PM",
+ "generated_ts": 1798587000,
  "items": [],
  "locked": true,
- "now_playing": "Mario Kart: Double Dash!!",
- "platform": "Nintendo GameCube",
+ "now_playing": "The Legend of Zelda: Ocarina of Time",
+ "platform": "Nintendo Switch",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Nintendo_GameCube"
+ "theme": "Nintendo_Switch"
 }
