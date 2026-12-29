@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
  "count": 2,
- "generated_at": "Dec 29, 2026 01:30 PM",
- "generated_ts": 1798572600,
+ "generated_at": "Dec 29, 2026 02:05 PM",
+ "generated_ts": 1798574700,
  "items": [
   {
    "login": "big_tx",
@@ -21,7 +21,7 @@
  ],
  "locked": true,
  "now_playing": "Lucienne's Quest",
- "platform": "JustChatting",
+ "platform": "Starting Soon",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
  "theme": "Default"
