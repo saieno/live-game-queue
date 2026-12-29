@@ -1,49 +1,42 @@
 {
  "channel": "retrosaieno",
- "count": 5,
- "generated_at": "Dec 29, 2026 12:05 PM",
- "generated_ts": 1798567500,
+ "count": 4,
+ "generated_at": "Dec 29, 2026 12:10 PM",
+ "generated_ts": 1798567800,
  "items": [
   {
-   "login": "x33843",
-   "pos": 1,
-   "requested_at": "2026-12-29T17:59:03.848087+00:00",
-   "title": "Maui Mallard in Cold Shadow",
-   "username": "x33843"
-  },
-  {
    "login": "shadvi7z",
-   "pos": 2,
+   "pos": 1,
    "requested_at": "2026-12-29T16:21:02.314585+00:00",
    "title": "Astro Boy: The Video Game",
    "username": "Shadvi7Z"
   },
   {
    "login": "blitzbrom",
-   "pos": 3,
+   "pos": 2,
    "requested_at": "2026-12-29T16:41:11.806087+00:00",
    "title": "Legacy of Kain: Soul Reaver",
    "username": "BlitzBrom"
   },
   {
    "login": "gypsy_darling",
-   "pos": 4,
+   "pos": 3,
    "requested_at": "2026-12-29T17:02:27.220592+00:00",
    "title": "Lucienne's Quest",
    "username": "Gypsy_Darling"
   },
   {
    "login": "big_tx",
-   "pos": 5,
+   "pos": 4,
    "requested_at": "2026-12-29T17:40:30.699085+00:00",
    "title": "Tekken Tag Tournament",
    "username": "Big_Tx"
   }
  ],
  "locked": false,
- "now_playing": "Whirlo",
- "platform": "JustChatting",
+ "now_playing": "Maui Mallard in Cold Shadow",
+ "platform": "Super Nintendo Entertainment System",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Default"
+ "theme": "Super_Nintendo_Entertainment_System"
 }
