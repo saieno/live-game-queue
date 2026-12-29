@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
- "count": 6,
- "generated_at": "Dec 29, 2026 10:45 AM",
- "generated_ts": 1798562700,
+ "count": 7,
+ "generated_at": "Dec 29, 2026 11:05 AM",
+ "generated_ts": 1798563900,
  "items": [
   {
    "login": "derpytater143",
@@ -45,6 +45,13 @@
    "requested_at": "2026-12-29T16:41:11.806087+00:00",
    "title": "Legacy of Kain: Soul Reaver",
    "username": "BlitzBrom"
+  },
+  {
+   "login": "gypsy_darling",
+   "pos": 7,
+   "requested_at": "2026-12-29T17:02:27.220592+00:00",
+   "title": "Lucienne's Quest",
+   "username": "Gypsy_Darling"
   }
  ],
  "locked": false,
