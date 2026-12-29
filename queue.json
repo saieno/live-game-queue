@@ -1,8 +1,8 @@
 {
  "channel": "retrosaieno",
- "count": 5,
- "generated_at": "Dec 29, 2026 10:40 AM",
- "generated_ts": 1798562400,
+ "count": 6,
+ "generated_at": "Dec 29, 2026 10:45 AM",
+ "generated_ts": 1798562700,
  "items": [
   {
    "login": "derpytater143",
@@ -38,6 +38,13 @@
    "requested_at": "2026-12-29T16:22:35.464584+00:00",
    "title": "Whirlo",
    "username": "x33843"
+  },
+  {
+   "login": "blitzbrom",
+   "pos": 6,
+   "requested_at": "2026-12-29T16:41:11.806087+00:00",
+   "title": "Legacy of Kain: Soul Reaver",
+   "username": "BlitzBrom"
   }
  ],
  "locked": false,
