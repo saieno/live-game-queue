@@ -1,56 +1,49 @@
 {
  "channel": "retrosaieno",
- "count": 6,
- "generated_at": "Dec 29, 2026 10:35 AM",
- "generated_ts": 1798562100,
+ "count": 5,
+ "generated_at": "Dec 29, 2026 10:40 AM",
+ "generated_ts": 1798562400,
  "items": [
   {
-   "login": "cyona_vt",
-   "pos": 1,
-   "requested_at": "2026-12-28T20:08:56.935791+00:00",
-   "title": ".hack//Infection",
-   "username": "Cyona_VT"
-  },
-  {
    "login": "derpytater143",
-   "pos": 2,
+   "pos": 1,
    "requested_at": "2026-12-28T20:29:14.218794+00:00",
    "title": "Spyro 2: Ripto's Rage!",
    "username": "DerpyTater143"
   },
   {
    "login": "big_tx",
-   "pos": 3,
+   "pos": 2,
    "requested_at": "2026-12-28T20:29:56.839292+00:00",
    "title": "Bloody Roar",
    "username": "Big_Tx"
   },
   {
    "login": "itsclairbear",
-   "pos": 4,
+   "pos": 3,
    "requested_at": "2026-12-28T20:30:20.373296+00:00",
    "title": "Jak and Daxter: The Precursor Legacy",
    "username": "ItsClairBear"
   },
   {
    "login": "shadvi7z",
-   "pos": 5,
+   "pos": 4,
    "requested_at": "2026-12-29T16:21:02.314585+00:00",
    "title": "Astro Boy: The Video Game",
    "username": "Shadvi7Z"
   },
   {
    "login": "x33843",
-   "pos": 6,
+   "pos": 5,
    "requested_at": "2026-12-29T16:22:35.464584+00:00",
    "title": "Whirlo",
    "username": "x33843"
   }
  ],
  "locked": false,
- "now_playing": "Ninja Combat",
- "platform": "SNK NeoGeo AES",
+ "now_playing": ".hack//Infection",
+ "platform": "Sony PlayStation 2",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "SNK_NeoGeo_AES"
+ "theme": "Sony_PlayStation_2"
 }
