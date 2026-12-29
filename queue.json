@@ -1,56 +1,49 @@
 {
  "channel": "retrosaieno",
- "count": 6,
- "generated_at": "Dec 29, 2026 11:25 AM",
- "generated_ts": 1798565100,
+ "count": 5,
+ "generated_at": "Dec 29, 2026 11:30 AM",
+ "generated_ts": 1798565400,
  "items": [
   {
-   "login": "big_tx",
-   "pos": 1,
-   "requested_at": "2026-12-28T20:29:56.839292+00:00",
-   "title": "Bloody Roar",
-   "username": "Big_Tx"
-  },
-  {
    "login": "itsclairbear",
-   "pos": 2,
+   "pos": 1,
    "requested_at": "2026-12-28T20:30:20.373296+00:00",
    "title": "Jak and Daxter: The Precursor Legacy",
    "username": "ItsClairBear"
   },
   {
    "login": "shadvi7z",
-   "pos": 3,
+   "pos": 2,
    "requested_at": "2026-12-29T16:21:02.314585+00:00",
    "title": "Astro Boy: The Video Game",
    "username": "Shadvi7Z"
   },
   {
    "login": "x33843",
-   "pos": 4,
+   "pos": 3,
    "requested_at": "2026-12-29T16:22:35.464584+00:00",
    "title": "Whirlo",
    "username": "x33843"
   },
   {
    "login": "blitzbrom",
-   "pos": 5,
+   "pos": 4,
    "requested_at": "2026-12-29T16:41:11.806087+00:00",
    "title": "Legacy of Kain: Soul Reaver",
    "username": "BlitzBrom"
   },
   {
    "login": "gypsy_darling",
-   "pos": 6,
+   "pos": 5,
    "requested_at": "2026-12-29T17:02:27.220592+00:00",
    "title": "Lucienne's Quest",
    "username": "Gypsy_Darling"
   }
  ],
  "locked": false,
- "now_playing": "Spyro 2: Ripto's Rage!",
- "platform": "Wheel of Nostalgia",
+ "now_playing": "Bloody Roar",
+ "platform": "Sony PlayStation 1",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Default"
+ "theme": "Sony_PlayStation_1"
 }
