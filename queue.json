@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Dec 29, 2026 06:55 PM",
- "generated_ts": 1798592100,
+ "generated_at": "Dec 29, 2026 07:00 PM",
+ "generated_ts": 1798592400,
  "items": [],
  "locked": true,
- "now_playing": "Phantasy Star Online Ver. 2",
- "platform": "Sega Dreamcast",
+ "now_playing": "Phantasy Star Nova",
+ "platform": "Sony PlayStation Vita",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Sega_Dreamcast"
+ "theme": "Sony_PlayStation_Vita"
 }
