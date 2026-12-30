@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Dec 29, 2026 08:24 PM",
- "generated_ts": 1798597499,
+ "generated_at": "Dec 29, 2026 08:29 PM",
+ "generated_ts": 1798597799,
  "items": [],
  "locked": true,
- "now_playing": "Zen: Intergalactic Ninja",
- "platform": "Wheel of Nostalgia",
+ "now_playing": "Pokémon Red Version",
+ "platform": "Nintendo Game Boy",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Default"
+ "theme": "Nintendo_Game_Boy"
 }
