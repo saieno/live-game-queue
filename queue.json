@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Dec 30, 2026 01:15 PM",
- "generated_ts": 1798658100,
+ "generated_at": "Dec 30, 2026 01:20 PM",
+ "generated_ts": 1798658400,
  "items": [],
  "locked": true,
- "now_playing": "The Legend of Zelda: Ocarina of Time",
- "platform": "Nintendo Switch",
+ "now_playing": "The Legend of Zelda: The Wind Waker",
+ "platform": "Nintendo GameCube",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Nintendo_Switch"
+ "theme": "Nintendo_GameCube"
 }
