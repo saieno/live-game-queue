@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Jan 01, 2027 12:25 PM",
- "generated_ts": 1798827900,
+ "generated_at": "Jan 01, 2027 12:30 PM",
+ "generated_ts": 1798828200,
  "items": [],
  "locked": true,
- "now_playing": "Soul Calibur",
- "platform": "Wheel of Nostalgia",
+ "now_playing": "SoulCalibur VI",
+ "platform": "Sony PlayStation 4",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Default"
+ "theme": "Sony_PlayStation_4"
 }
