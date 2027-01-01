@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Jan 01, 2027 10:55 AM",
- "generated_ts": 1798822500,
+ "generated_at": "Jan 01, 2027 11:00 AM",
+ "generated_ts": 1798822800,
  "items": [],
  "locked": true,
- "now_playing": "Metal Slug: Super Vehicle-001",
- "platform": "Wheel of Nostalgia",
+ "now_playing": "Mercenary Kings: Reloaded Edition",
+ "platform": "Nintendo Switch",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Default"
+ "theme": "Nintendo_Switch"
 }
