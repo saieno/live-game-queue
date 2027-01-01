@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Jan 01, 2027 11:40 AM",
- "generated_ts": 1798825200,
+ "generated_at": "Jan 01, 2027 11:45 AM",
+ "generated_ts": 1798825500,
  "items": [],
  "locked": true,
- "now_playing": "Shadow of the Ninja: Reborn",
- "platform": "Nintendo Switch",
+ "now_playing": "Shadow of the Ninja",
+ "platform": "Nintendo Entertainment System",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Nintendo_Switch"
+ "theme": "Nintendo_Entertainment_System"
 }
