@@ -1,13 +1,13 @@
 {
  "channel": "retrosaieno",
  "count": 0,
- "generated_at": "Jan 01, 2027 10:45 AM",
- "generated_ts": 1798821900,
+ "generated_at": "Jan 01, 2027 10:50 AM",
+ "generated_ts": 1798822200,
  "items": [],
  "locked": true,
- "now_playing": "Mario Kart World",
- "platform": "Nintendo Switch",
+ "now_playing": "Metal Slug: Super Vehicle-001",
+ "platform": "SNK NeoGeo AES",
  "schema": 1,
  "site": "RetroSaieno — Game Queue",
- "theme": "Nintendo_Switch"
+ "theme": "SNK_NeoGeo_AES"
 }
